@@ -1,15 +1,15 @@
 class Teaide < Formula
   desc "IDE where people review and agents write"
   homepage "https://teaide.dev/"
-  version "0.1.26"
+  version "0.1.27"
   license "FSL-1.1-ALv2"
 
   if Hardware::CPU.arm?
-    url "https://teaide.dev/download/0.1.26/teaide-0.1.26-linux-arm64.tar.gz"
-    sha256 "614cb8d7387772fe4a5f74611e4e0bf5a6e3f249758c2a48fd0de5ca3a1b53ea"
+    url "https://teaide.dev/download/0.1.27/teaide-0.1.27-linux-arm64.tar.gz"
+    sha256 "4f20d7f0b0f9e15936126b79105bca7b957a42b75bc9cf1ccf327eeb1ad641fa"
   else
-    url "https://teaide.dev/download/0.1.26/teaide-0.1.26-linux-amd64.tar.gz"
-    sha256 "d24f1fee3394437002cc0252f346954f01eadb6fdd78b66b46c2e2200ec5eef0"
+    url "https://teaide.dev/download/0.1.27/teaide-0.1.27-linux-amd64.tar.gz"
+    sha256 "ef57600581c41192308c948e03275a303efe0dfb095a59c4caee2822b26af4b5"
   end
 
   livecheck do
